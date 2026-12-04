@@ -1,9 +1,3 @@
-# -*- coding: utf-8 -*-
-"""
-Created on Mon Jan 6 14:59:23 2020
-
-@author: 박창희 (주)지오그린21
-"""
 import numpy as np
 from math import sqrt
 from pathlib import Path
