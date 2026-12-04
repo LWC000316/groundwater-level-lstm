@@ -1,0 +1,4 @@
+Train RMSE: 0.254
+Train R2: 0.873
+Test RMSE: 0.158
+Test R2: 0.885
